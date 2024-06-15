@@ -1,8 +1,10 @@
 # Notes for Design
-* **Linking to twitch database in js files**
-* **Possibly change display images** (mukul karan johnston)
-* **Change pop up messages** (mukul karan johnston)
-* **Have to redesign manifest.json** (hub james jacob)
+- **Linking to twitch database in js files**
+- **Possibly change display images** (mukul karan johnston)
+- **Change pop up messages** (mukul karan johnston)
+- **Have to redesign manifest.json** (hub james jacob)
+- **Reformat background.js, background.js.map, options.js, popup.css, options.css (hub james jacob)**
+- **Reformat options.css.map, popup.css.map, options.js.map, popup.js, popup.js.map (mukul karan johnston)**
 * **Probably others**
 
 
