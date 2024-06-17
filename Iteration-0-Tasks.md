@@ -8,4 +8,4 @@
 
 ## For next time...
 - Linking to twitch database in js files
-
+- "Select All" option
