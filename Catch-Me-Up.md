@@ -22,15 +22,4 @@
 
 # Example Directory:
 
-my-extension/
-├── manifest.json
-├── background.js
-├── popup.html
-├── popup.js
-├── content.js
-├── options.html (optional)
-├── options.js (optional)
-├── icon.png
-├── icon16.png
-├── icon48.png
-└── icon128.png
+![Example Directory](https://github.com/muksaw/DefineWord/blob/main/images/exampledirectory.PNG?raw=true)
