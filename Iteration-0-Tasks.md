@@ -8,6 +8,9 @@
 
 - Add a service worker for the extension, to run the actual functionality. (Completed, Mukul + Johnston)
 
+
+- Create icon (Incomplete)
+
 ## For next time...
 
 - Fix the functionality of the context menu button.
