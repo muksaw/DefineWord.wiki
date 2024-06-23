@@ -23,4 +23,6 @@
 
     -  After fixing the issues, within this popup, we can potentially add functionality of prompting AI for the definition for a more nuanced response. Keeping the definition of a word similar to how google docs does it (image attached below) may look better, however.
 
+
+
 ![Google Docs Define](https://github.com/muksaw/DefineWord/blob/main/images/Defineexample.PNG?raw=true)
