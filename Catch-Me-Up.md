@@ -22,7 +22,7 @@
 
 # Example Directory:
 
-`my-extension/
+my-extension/
 ├── manifest.json
 ├── background.js
 ├── popup.html
@@ -33,4 +33,4 @@
 ├── icon.png
 ├── icon16.png
 ├── icon48.png
-└── icon128.png`
+└── icon128.png
