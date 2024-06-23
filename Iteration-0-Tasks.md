@@ -13,7 +13,7 @@
 
 ## For next time...
 
-- Fix the functionality of the context menu button.
+- Fix the functionality of the context menu button ( **Important to note, that issues with this will be heavily concentrated in background.js** )
 
 
     - Current issue is that, upon trying to fetch the definition of the word from the API library, it will not create a pop up window, unless using the "alert" function. Even when using the alert function, it is formatted like raw data from a json file.
