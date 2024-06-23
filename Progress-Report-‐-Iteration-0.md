@@ -1,4 +1,5 @@
-# A google chrome extension has a few important components.. 
+# Written by : Mukul, Johnston
+## A google chrome extension has a few important components.. 
 - Manifest file (manifest.json) 
     - most crucial file for any Chrome extension. It contains metadata about the extension, such as its name, version, description, permissions, and the 
       files it uses.
@@ -13,7 +14,7 @@
 - Service Worker (service_worker.js):
     - used for background tasks and handling events in Manifest V3.
 
-# Optional Components: 
+## Optional Components: 
 - Content Script (content.js, but not necessary for the functionality of this application)
     - scripts that run in the context of web pages. They can read and modify the DOM of the pages the extension interacts with.
 - Options Page (options.html, options.js):
