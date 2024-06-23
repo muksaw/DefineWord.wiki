@@ -1,6 +1,6 @@
 # Notes for Design
 ## Tasks
-- Create manifest.json, pop.js, pop.html, and background.js as a baseline for the extension (Completed, Mukul + Johnston)
+- Create manifest.json, popup.js, popup.html, and background.js as a baseline for the extension (Completed, Mukul + Johnston)
     - Option successfully appears in context menu, but is faulty.
 ## For next time...
 - Fix the functionality of the context menu button.
