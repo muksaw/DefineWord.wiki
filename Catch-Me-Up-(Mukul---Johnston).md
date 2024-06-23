@@ -1,5 +1,4 @@
-# Using this as a quick catch me up for those who were busy...
-## A google chrome extension has a few important components..
+# A google chrome extension has a few important components.. 
 - Manifest file (manifest.json) 
     - most crucial file for any Chrome extension. It contains metadata about the extension, such as its name, version, description, permissions, and the 
       files it uses.
