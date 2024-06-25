@@ -7,3 +7,5 @@
 - sometimes definitions don't load.. doesn't seem as big of an issue.
 
 - the extension logo won't appear for me if I try to load it as unpacked? might be clientside.
+
+- the "Definitions from Free Dictionary API" and "X" symbol don't always align, perhaps can append the X to the text.
