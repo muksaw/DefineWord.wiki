@@ -1,5 +1,5 @@
 # Privacy Policy
-## Last Updated: 6/25/2024
+** Last Updated: 6/25/2024**
 
 DefineWord is committed to protecting your privacy. This Privacy Policy explains how our Google Chrome extension collects, uses, and shares information from users.
 
