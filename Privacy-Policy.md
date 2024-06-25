@@ -21,6 +21,6 @@ We take reasonable measures to protect the information processed by the Extensio
 
 We do not sell, trade, or otherwise transfer your personal information to third parties without your consent.
 
-# **Contact Us:**
+## **Contact Us:**
 
 If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at extensionsfun@gmail.com.
