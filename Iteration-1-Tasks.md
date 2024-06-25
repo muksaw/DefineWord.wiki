@@ -5,3 +5,5 @@
 - if window is on bottom of the page, it should open upwards, rather than downwards so that it doesn't spawn out of view.  (Fixed)
 
 - sometimes definitions don't load.. doesn't seem as big of an issue.
+
+- the extension logo won't appear for me if I try to load it as unpacked? might be clientside.
