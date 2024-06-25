@@ -1,7 +1,7 @@
-- noticed that when opening a window for definition, and scrolling, it stays in the same location on your screen, rather than scrolling up with the rest of the page.
+- noticed that when opening a window for definition, and scrolling, it stays in the same location on your screen, rather than scrolling up with the rest of the page. (Fixed)
 
 - doesn't work with some texts sometimes, may be stylish fonts, etc.
 
-- if window is on bottom of the page, it should open upwards, rather than downwards so that it doesn't spawn out of view. 
+- if window is on bottom of the page, it should open upwards, rather than downwards so that it doesn't spawn out of view.  (Fixed)
 
 - sometimes definitions don't load.. doesn't seem as big of an issue.
